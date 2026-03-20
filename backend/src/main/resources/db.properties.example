@@ -1,0 +1,10 @@
+# db.properties
+# Copy this file to db.properties and fill in your credentials
+
+db.url=jdbc:postgresql://localhost:5432/familytreedb
+db.username=YOUR_DB_USERNAME
+db.password=YOUR_DB_PASSWORD
+
+# HikariCP pool settings
+db.pool.maxSize=10
+db.pool.minIdle=2

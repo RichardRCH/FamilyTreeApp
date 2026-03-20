@@ -1,0 +1,33 @@
+package com.familytree.model;
+
+/**
+ * Model representing a person category (e.g. Father, Mother, Child).
+ * Categories are user-managed: they can be added, edited or removed at runtime.
+ */
+public class Category {
+
+    private Long   id;
+    private String name;
+    private String description; // optional free-text description
+
+    // ?? Constructors ??????????????????????????????????????????????????????????
+
+    public Category() {}
+
+    public Category(Long id, String name, String description) {
+        this.id          = id;
+        this.name        = name;
+        this.description = description;
+    }
+
+    // ?? Getters & Setters ?????????????????????????????????????????????????????
+
+    public Long getId()                           { return id; }
+    public void setId(Long id)                    { this.id = id; }
+
+    public String getName()                       { return name; }
+    public void setName(String name)              { this.name = name; }
+
+    public String getDescription()                { return description; }
+    public void setDescription(String description){ this.description = description; }
+}

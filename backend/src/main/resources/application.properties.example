@@ -1,0 +1,13 @@
+# Spring Boot datasource (PostgreSQL)
+# Copy this file to application.properties and fill in your credentials
+spring.datasource.url=jdbc:postgresql://localhost:5432/familytreedb
+spring.datasource.username=YOUR_DB_USERNAME
+spring.datasource.password=YOUR_DB_PASSWORD
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# Server
+server.port=8080
+server.servlet.context-path=/familytree
+
+# Return only non-null fields in JSON responses
+spring.jackson.default-property-inclusion=non_null
